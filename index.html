@@ -1,0 +1,2636 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERSON TURİZM</title>
+    <meta name="description"
+        content="Erson Turizm; İstanbul'da personel taşımacılığı, okul servisi ve gezi organizasyon hizmetleri sunar. Konforlu ve güvenli ulaşım çözümleri.">
+    <meta name="keywords"
+        content="erson turizm, istanbul personel servisi, avrupa yakası okul servisi, vip transfer, düğün, kına, gezi, nişan servisi, havaalanı transfer, personel taşımacılığı">
+    <meta name="author" content="Erson Turizm">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Erson Turizm - Okul Servisi & Personel Taşımacılığı">
+    <meta property="og:description"
+        content="Güvenli, konforlu ve zamanında ulaşım. 1998'den beri İstanbul'un hizmetindeyiz.">
+    <meta property="og:image" content="https://ersonturizm.com/Galeri/home_3.jpg">
+    <meta property="og:url" content="https://ersonturizm.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Erson Turizm">
+    <meta name="theme-color" content="#0b1116">
+    <link rel="canonical" href="https://ersonturizm.com/">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        /* KISIM 1 */
+        /* GENEL AYARLAR */
+
+        :root {
+            /* #3498db; */
+            --bg-dark: #0b1116;
+            --bg-panel: rgba(21, 27, 35, 0.85);
+            --blue: #3498db;
+            --text-main: #f0f6fc;
+            --text-muted: #8b949e;
+            --sidebar-width: 280px;
+            --main-font: 'Roboto', sans-serif;
+            --heading-font: 'Oswald', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--main-font);
+            color: var(--text-main);
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /*  SCROLLBAR TASARIMI  */
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0b1116;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--blue);
+        }
+
+        /*  SECIM RENGI  */
+        ::-moz-selection {
+            background: #f1c40f;
+            color: #000000;
+            text-shadow: none;
+        }
+
+        ::selection {
+            background: #f1c40f;
+            color: #000000;
+            text-shadow: none;
+        }
+
+        /*  METIN SECIMI  */
+        /* METIN SEÇIMI ENGELLEME */
+        input:focus,
+        textarea:focus {
+            border-color: var(--blue);
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow: 0 0 15px rgba(52, 152, 219, 0.3);
+            transform: scale(1.02);
+        }
+
+        /* METIN SECIMI (IZIN VERILEN) */
+        input,
+        textarea,
+        .allow-select {
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+            -ms-user-select: text !important;
+            user-select: text !important;
+            cursor: text;
+            -webkit-user-drag: none;
+            user-drag: none;
+        }
+
+        /* PRELOADER */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader-text {
+            font-family: var(--heading-font);
+            font-size: 4rem;
+            font-weight: bold;
+            position: relative;
+            color: rgba(255, 255, 255, 0.1);
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .loader-text::before {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            color: var(--blue);
+            border-right: 4px solid var(--blue);
+            overflow: hidden;
+            animation: singleFlow 1.5s linear forwards;
+        }
+
+        @keyframes singleFlow {
+            0% {
+                width: 0;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        /* KISIM 2 */
+        /* ANA SAYFA GIRIS */
+        #home {
+            background-image: linear-gradient(to right, #0b1116 0%, rgba(11, 17, 22, 0.7) 60%, rgba(11, 17, 22, 0.4) 100%),
+                url('Galeri/home_3.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            transition: background-image 1s ease-in-out;
+        }
+
+        #home::before,
+        #home::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: opacity 1.5s ease-in-out;
+            z-index: -1;
+        }
+
+        #home::before {
+            opacity: 1;
+        }
+
+        #home::after {
+            opacity: 0;
+        }
+
+        h1 {
+            font-family: var(--heading-font);
+            font-size: 5.5rem;
+            line-height: 1;
+            margin-bottom: 25px;
+            color: white;
+            text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.8);
+        }
+
+        h1 span {
+            color: var(--blue);
+        }
+
+        .hero-desc {
+            max-width: 750px;
+            font-size: 1.3rem;
+            color: #dcdcdc;
+            border-left: 4px solid var(--blue);
+            padding-left: 25px;
+            margin-bottom: 40px;
+            background: linear-gradient(90deg, rgba(52, 152, 219, 0.1), transparent);
+        }
+
+        /* KISIM 3 BUTONLAR BASLANGICI */
+        /* BUTONLAR BASLANGICI */
+        /* hemen teklif al buton baslangic */
+        .btn-hemenTeklifAl {
+            border-radius: 4px;
+        }
+
+        .btn-hemenTeklifAl {
+            padding: 18px 50px;
+            background: var(--blue);
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            transition: 0.3s;
+            clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+        }
+
+        .btn-hemenTeklifAl:hover {
+            background: white;
+            transform: translateX(10px);
+        }
+
+        /* diger butonlar */
+        .btn-main {
+            padding: 18px 50px;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            transition: 0.3s;
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(52, 152, 219, 0.4);
+            cursor: pointer;
+        }
+
+        .btn-main:hover {
+            background: white;
+            color: var(--blue);
+            transform: translateX(10px);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+        }
+
+        /* COPY Button BASLANGICI */
+        /* Sidebar footer içindeki telefon ve mail satırları */
+        .sidebar-contact-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* yan yana hizalama */
+        .contact-row {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+
+        /* telefon ve mail link */
+        .sidebar-link {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .sidebar-link:hover {
+            color: white;
+        }
+
+        /* kopyalama icon */
+        .copy-btn {
+            cursor: pointer;
+            color: var(--blue);
+            position: relative;
+            font-size: 1rem;
+            transition: 0.3s;
+            opacity: 0.7;
+            padding: 5px;
+        }
+
+        .copy-btn:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .copy-btn::after {
+            content: "Kopyalandı!";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%) translateY(10px);
+            color: #2ecc71;
+            font-size: 0.7rem;
+            font-weight: bold;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+
+        .copy-btn.copied::after,
+        .copy-btn.copied::before {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(-5px);
+        }
+
+        /* 4. KISIM (ICERIK)(LAYOUT) BASLANGICI */
+        /* GENEL BASLIK */
+        /* BASLIK KUTULARI */
+        main {
+            margin-left: var(--sidebar-width);
+            width: calc(100% - var(--sidebar-width));
+            position: relative;
+        }
+
+        /* BASLIK KUTU ICERISI */
+        section {
+            min-height: 100vh;
+            padding: 80px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            position: relative;
+        }
+
+        /* KAYDIRMA ANIMASYONU */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /*GENEL BASLIK ALTI CIZGISI VE BASLIK*/
+        /* BASLIK */
+        .section-title {
+            font-family: var(--heading-font);
+            font-size: 3rem;
+            color: white;
+            position: relative;
+            margin-bottom: 60px;
+            display: block;
+            text-align: center;
+            width: 100%;
+        }
+
+        /* ÇİZGİ KISMI */
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background:
+                linear-gradient(90deg, transparent 0%, var(--blue) 50%, transparent 100%);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+            opacity: 0.8;
+        }
+
+        /* HIZMETLERIMIZ 1. KISIM (HIZMET KARTLARI) BASLANGICI */
+
+        /* KUTU DIZILIS */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        @media (max-width: 989px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer-links {
+            margin-top: 24px;
+            margin-bottom: 8px;
+            text-align: center;
+            font-size: 13px;
+            letter-spacing: 0.50px;
+        }
+
+        .footer-links a {
+            color: #7da6c9;
+            text-decoration: none;
+            transition: color 0.50s ease;
+        }
+
+        .footer-links a:hover {
+            color: #a8c7e6;
+        }
+
+
+        /* KUTU TASARIM */
+        .service-box {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(5px);
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .service-box:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--blue);
+            box-shadow: 0 10px 30px rgba(52, 152, 219, 0.1);
+        }
+
+        /* KUTU STILL */
+        .service-box h3 {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            color: var(--blue);
+            margin-bottom: 15px;
+        }
+
+        /* KUTU NO */
+        .service-number {
+            font-family: var(--heading-font);
+            font-size: 4rem;
+            color: rgba(255, 255, 255, 0.03);
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-weight: bold;
+        }
+
+        .service-desc {
+            color: #aaa;
+        }
+
+        .service-link {
+            color: var(--blue);
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* HIZMETLERIMIZ 2. KISIM (SUREC) BASLANGICI */
+        /* KUTU TASARIM */
+        #process {
+            margin-top: 50px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+            background-color: #0b1116;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* KUTU ICI DIZILIM */
+        .process-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        /* KUTU ICI TASARIM */
+        .process-step {
+            flex: 1;
+            min-width: 220px;
+            max-width: 280px;
+            text-align: center;
+            position: relative;
+            padding: 20px 10px;
+            transition: 0.4s ease;
+        }
+
+        .process-step:hover {
+            transform: translateY(-15px);
+        }
+
+        /* IKON KUTU OLUSUMU */
+        .step-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 35px;
+            background: linear-gradient(135deg, var(--blue), #2980b9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+            position: relative;
+            box-shadow: 0 0 30px rgba(52, 152, 219, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.2);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 4px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .process-step:hover .step-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 0 50px rgba(52, 152, 219, 0.8), inset 0 0 30px rgba(255, 255, 255, 0.4);
+            background: linear-gradient(135deg, #2980b9, var(--blue));
+        }
+
+        /* IKON KUTU NO */
+        .step-number {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: white;
+            color: var(--blue);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            font-size: 1rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid var(--blue);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* KUTU ICI YAZI STIL */
+        .process-step h3 {
+            color: white;
+            font-family: var(--heading-font);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .process-step p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            padding: 0 10px;
+        }
+
+        /* KURUMSAL 1. KISIM (NEDEN ERSON) BASLANGIC */
+        /* NEDEN ERSON arka plan */
+        #about {
+            background: linear-gradient(to bottom, #0b1116, #0f151c);
+        }
+
+        /* KUTU DIZILIS */
+        .about-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        /* KUTU IC SOL TARAF */
+        .about-text-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        /* KUTU ICI YAZI STILI */
+        .about-text-content p {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .about-list {
+            list-style: none;
+            color: #aaa;
+        }
+
+        .about-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .about-list li:last-child {
+            display: flex;
+            align-items: center;
+        }
+
+        .about-list li span {
+            color: var(--blue);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* KUTU ICI SAG TARAF (GORSEL) */
+        .about-image-wrapper {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        /* CERCEVE */
+        .image-border-decor {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--blue);
+            z-index: 0;
+        }
+
+        .about-image-wrapper img {
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.8);
+        }
+
+        .about-image-wrapper:hover .image-border-decor {
+            top: 10px;
+            left: 10px;
+        }
+
+        /* KURUMSAL 2. KISIM (SAYAC) BASLANGICI */
+        /* STATS ARKA PLAN */
+        .stats-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            margin-top: 60px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            width: 100%;
+            max-width: 900px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        /* KUTU ICI SIRA */
+        .stat-item {
+            text-align: center;
+            flex: 1;
+        }
+
+        /* KUTU ICI SAYILAR */
+        .stat-number {
+            font-family: var(--heading-font);
+            font-size: 4rem;
+            font-weight: bold;
+            color: var(--blue);
+            line-height: 1;
+            text-shadow: 0 0 20px rgba(52, 152, 219, 0.3);
+        }
+
+        /* KUTU ICI DUZENLEME */
+        .stat-label {
+            font-size: 0.9rem;
+            color: #ccc;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        /* KUTU ARALARI CIZGI */
+        .stat-divider {
+            width: 1px;
+            height: 60px;
+            background: linear-gradient(to bottom, transparent, var(--blue), transparent);
+            opacity: 0.5;
+        }
+
+        /* KURDELE ICIN OZEL KART KISMI */
+        .special-card {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* KURDELENIN KENDISI */
+        .corner-ribbon {
+            font-family: var(--heading-font);
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #bf953f);
+            color: #0b1116;
+            padding: 8px 50px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            transform: rotate(45deg);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+            z-index: 10;
+        }
+
+        /* KURDELE KIVRIM EFEKT */
+        .corner-ribbon::before,
+        .corner-ribbon::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            width: 0;
+            height: 0;
+            border-top: 6px solid #6b5310;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+        }
+
+        .corner-ribbon::before {
+            left: 0;
+        }
+
+        .corner-ribbon::after {
+            right: 0;
+        }
+
+        /* ARAC FILOSU BASLANGICI */
+        /* ANA KUTU */
+        .fleet-gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 300px);
+            gap: 15px;
+        }
+
+        /* IC GORSEL KUTU */
+        .fleet-item {
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            cursor: pointer;
+            border-radius: 4px;
+            filter: grayscale(40%);
+            transition: 0.4s;
+        }
+
+        .fleet-item img {
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            cursor: pointer;
+            border-radius: 4px;
+            filter: grayscale(40%);
+            transition: 0.4s;
+
+        }
+
+        .fleet-item:hover {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+            z-index: 10;
+        }
+
+        /* ANA GORSEL */
+        .fleet-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        /* GORSEL INTRO */
+        .fleet-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: 0.4s;
+            transform: translateY(20px);
+        }
+
+        .fleet-item:hover .fleet-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ARAC INTRO */
+        .fleet-name {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            color: var(--blue);
+        }
+
+        /* LIGHTBOX ARKA PLAN */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 5000;
+            cursor: zoom-out;
+        }
+
+        /* LIGHTBOX SELECTED GORSEL */
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border: 2px solid var(--blue);
+            box-shadow: 0 0 50px rgba(52, 152, 219, 0.3);
+        }
+
+        /* ILETISIM BASLANGICI */
+        /* ANA KUTU */
+        .contact-container {
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-sizing: border-box;
+            display: flex;
+            gap: 0;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+        }
+
+        /* IC SOL KUTU */
+        .contact-info-box {
+            min-width: 450px;
+            flex: 1;
+            background: linear-gradient(45deg, var(--blue), #2980b9);
+            color: black;
+            padding: 60px;
+        }
+
+        /* SOL KUTU IC STIL */
+        .contact-title {
+            font-family: var(--heading-font);
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .contact-subtitle {
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .contact-info-box p:nth-of-type(2) {
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+
+        .contact-info-box p:nth-of-type(3) {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .contact-info-box p:last-of-type {
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        /* .contact-detail-row {
+        } */
+
+        /* SAG KUTU IC STIL */
+        .contact-form-box {
+            flex: 1;
+            background: #161b22;
+            padding: 60px;
+            min-width: 450px;
+        }
+
+        /* SAG KUTU SIRA */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* SAG KUTU IC KUTULAR */
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            background: #0d1117;
+            border: 1px solid #30363d;
+            color: white;
+            outline: none;
+        }
+
+        /* KUTU TIKLAMA */
+        .form-input:focus {
+            border-color: var(--blue);
+        }
+
+        /* GONDER BUTONU */
+        .contact-submit-btn {
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        textarea.form-input {
+            width: 100%;
+            min-height: 100px;
+            max-height: 300px;
+            resize: vertical;
+        }
+
+        /* SAG KUTU IC STIL SONU */
+        /* ANA KUTU SONU */
+        /* ILETISIM SONU */
+        /* FOOTER BASLANGIC */
+        .main-footer {
+            background: #020617;
+            padding: 60px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+        }
+
+        /* FOOTER ICERIK */
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* FOOTER ERSON YAZI */
+        .footer-logo {
+            font-family: var(--heading-font);
+            font-size: 2rem;
+            color: var(--blue);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* FOOTER TURIZM YAZI */
+        .footer-logo span {
+            color: white;
+        }
+
+        /* SLOGAN */
+        .footer-slogan {
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        /* SOSYAL MEDYA SIRA */
+        .footer-socials {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* SOSYAL MEDYA CERCEVE */
+        .social-circle {
+            width: 45px;
+            height: 45px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-circle:hover {
+            background: var(--blue);
+            border-color: var(--blue);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .footer-copyright {
+            color: #475569;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            padding-top: 20px;
+        }
+
+        .footer-span {
+            font-size: 0.8rem;
+            color: #444;
+        }
+
+        /* 5. KISIM SIDEBAR , MODAL's , NOTIFICATIONS BASLANGICI */
+        /* 5.1 SIDEBAR BASLANGIC */
+        #sidebar {
+            width: var(--sidebar-width);
+            background-color: var(--bg-panel);
+            backdrop-filter: blur(15px);
+            height: 100dvh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-right: 1px solid rgba(255, 255, 255, 0.05);
+            z-index: 2100;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        /* ERSON TURIZM */
+        .brand {
+            font-family: var(--heading-font);
+            color: var(--blue);
+            font-size: 2.2rem;
+            font-style: italic;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            line-height: 1;
+            text-shadow: 0 0 20px rgba(52, 152, 219, 0.4);
+            text-decoration: none;
+        }
+
+        /* TURIZM KISMI */
+        .brand span {
+            color: white;
+            font-size: 1.5rem;
+            display: block;
+            letter-spacing: 5px;
+        }
+
+        .brand:hover {
+            opacity: 0.7;
+            transform: scale(1.02);
+        }
+
+        /* MENU LINKLERI STILI */
+        nav ul {
+            list-style: none;
+            margin-top: 40px;
+        }
+
+        nav li {
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 10px 0;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: white;
+            padding-left: 15px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+
+        /* SELECTED ITEM LINE */
+        nav a::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            height: 2px;
+            background-color: var(--blue);
+            transition: 0.3s;
+            box-shadow: 0 0 10px var(--blue);
+        }
+
+        nav a:hover::before,
+        nav a.active::before {
+            width: 10px;
+        }
+
+        /* SIDEBAR ICIN FOOTER VE STIL */
+        .sidebar-footer p {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .sidebar-footer {
+            width: 100%;
+            margin-top: auto;
+            /* margin-bottom: -35px; */
+            margin-bottom: 0px;
+        }
+
+        /* FOOTER UZERI CIZGI */
+        .footer-separator {
+            width: 50px;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.2);
+            margin-bottom: 20px;
+        }
+
+        /* ILETISIM LINKLERI */
+        .sidebar-contact-link {
+            font-family: var(--main-font);
+            display: block;
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 1rem;
+            margin-bottom: 8px;
+            transition: 0.3s;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-contact-link:hover {
+            color: var(--blue);
+            padding-left: 5px;
+        }
+
+        /* 5.2 MODAL'S BASLANGICI */
+        /* MODAL */
+        /* modal box */
+        .service-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        /* modal açıldığında ekleme */
+        .service-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        /* modal içindeki içerik */
+        .modal-content {
+            background: #0f172a;
+            width: 90%;
+            max-width: 800px;
+            border-radius: 12px;
+            border: 1px solid var(--blue);
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 0 50px rgba(52, 152, 219, 0.2);
+            transform: scale(0.8);
+            transition: transform 0.3s ease;
+        }
+
+        .service-modal.active .modal-content {
+            transform: scale(1);
+
+        }
+
+        /* modal kapa */
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--blue);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        /* modal başlığı */
+        .modal-header {
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+        }
+
+        /* modal alt efekt */
+        .modal-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, #0f172a, transparent);
+        }
+
+        /* içerik */
+        .modal-header h2 {
+            font-family: var(--heading-font);
+            position: relative;
+            z-index: 2;
+            font-size: 2.5rem;
+            color: white;
+        }
+
+        .modal-body {
+            padding: 30px;
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .modal-body ul {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+
+        .modal-body li {
+            margin-bottom: 10px;
+        }
+
+        /* 5.3 NOTIFICATION'S BASLANGICI */
+        .notification {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--blue);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            z-index: 6000;
+            display: none;
+            font-weight: bold;
+            animation: slideDown 0.5s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                top: -50px;
+            }
+
+            to {
+                top: 20px;
+            }
+        }
+
+        /* 6. KISIM WHATSAPP , BACK TO TOP BASLANGICI */
+        /* 6.1 WHATSAPP BASLANGICI */
+        /* WHATSAPP LOGO */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+            z-index: 1999;
+            transition: 0.3s;
+            animation: pulse-green 2s infinite;
+        }
+
+        /* NABIZ ICIN ANIMASYON */
+        @keyframes pulse-green {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        .whatsapp-float:hover {
+            animation: none;
+            transform: scale(1.1);
+        }
+
+        /* 6.2 BACK TO TOP ICON BASLANGICI */
+        /* BACK TO TOP BUTON */
+        .back-to-top {
+            position: fixed;
+            bottom: 110px;
+            right: 22px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            backdrop-filter: blur(5px);
+            transition: all 0.35s ease;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1998;
+        }
+
+        /* Scroll gorunum */
+        .back-to-top.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .back-to-top:hover {
+            background: var(--blue);
+            border-color: var(--blue);
+            color: #0b1116;
+            transform: translateY(-6px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        /* ===================================================== */
+        /* 7. KISIM – MOBIL*/
+        /* ===================================================== */
+
+
+        /* MOBIL 1. KISIM – GENEL AYARLAR                         */
+
+        @media (max-width: 768px) {
+            body {
+                background-attachment: scroll;
+                /* overflow-x: hidden; */
+            }
+
+            section {
+                padding: 80px 5%;
+                max-width: 100%;
+                overflow-x: hidden;
+            }
+
+            h1 {
+                font-size: 3.5rem;
+            }
+        }
+
+        /* Alt iletisim kismi */
+
+        @media (max-width: 900px) {
+            .contact-container {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                overflow-x: hidden;
+                flex-direction: column;
+            }
+
+            .contact-info-box,
+            .contact-form-box {
+                min-width: 0;
+                width: 100%;
+                padding: 40px 20px;
+            }
+
+            .form-input,
+            .contact-submit-btn,
+            textarea.form-input {
+                width: 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                box-sizing: border-box
+            }
+
+            .contact-form-box {
+                padding-bottom: 90px !important;
+            }
+
+            .contact-title {
+                font-size: 2rem;
+
+            }
+        }
+
+        /* MOBIL 2. KISIM – PRELOADER                             */
+
+        @media (max-width: 768px) {
+            .loader-text {
+                font-size: 2.2rem;
+                letter-spacing: 2px;
+            }
+        }
+
+        /* MOBIL 3. KISIM – KURDELE                     */
+
+        @media (max-width: 768px) {
+            .corner-ribbon {
+                font-size: 0.55rem;
+                padding: 5px 25px;
+                top: -12px;
+                right: -12px;
+                transform: rotate(45deg) scale(0.8);
+            }
+
+            .corner-ribbon::before,
+            .corner-ribbon::after {
+                display: none;
+            }
+        }
+
+        /* MOBIL 4. KISIM – PROCESS (SUREC)                       */
+
+        @media (max-width: 900px) {
+            #process {
+                margin-top: 80px;
+                padding-top: 50px;
+            }
+
+            .step-arrow {
+                display: none;
+            }
+
+            .process-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+            }
+
+            .process-step {
+                max-width: 100%;
+                padding-bottom: 30px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+
+            .process-step:last-child {
+                border-bottom: none;
+            }
+        }
+
+        /* MOBIL 5. KISIM – STATS / SAYACLAR                      */
+
+        @media (max-width: 768px) {
+            .stats-wrapper {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .stat-divider {
+                width: 100px;
+                height: 1px;
+                background: linear-gradient(to right,
+                        transparent,
+                        var(--blue),
+                        transparent);
+            }
+        }
+
+        /* MOBIL 6. KISIM – FLEET / GALERI                        */
+
+        @media (max-width: 900px) {
+            .fleet-gallery {
+                display: flex;
+                flex-direction: column;
+                height: auto;
+            }
+
+            .fleet-item {
+                height: 250px;
+            }
+        }
+
+        .mobile-toggle {
+            display: none;
+        }
+
+        /* MOBIL 7. KISIM – SIDEBAR & MENÜ                        */
+        /* MOBILE TOGGLE DUZENLENECEK */
+        @media (max-width: 900px) {
+            .mobile-toggle {
+                display: block;
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                z-index: 2105 !important;
+                background: var(--blue);
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                cursor: pointer;
+                font-weight: bold;
+                letter-spacing: 1px;
+                transition: all 0.3s ease;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            }
+
+            .mobile-toggle:hover {
+                /* background: white; */
+                /* color: var(--blue); */
+                transform: translateY(-3px);
+                box-shadow: 0 10px 20px rgba(52, 152, 219, 0.4);
+            }
+
+            .mobile-toggle:active {
+                transform: translateY(0) scale(0.95);
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            }
+
+            /* MOBILE TOGGLE DUZENLENECEK */
+            aside {
+                transform: translateX(-100%);
+                width: 85%;
+                box-shadow: 10px 0 50px rgba(0, 0, 0, 0.8);
+            }
+
+            aside.active {
+                transform: translateX(0);
+            }
+
+            main {
+                margin-left: 0;
+                width: 100%;
+            }
+        }
+
+        /* MOBIL 8. KISIM – OVERLAY                               */
+
+        @media (max-width: 768px) {
+            #menu-overlay {
+                display: block;
+                position: fixed;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.7);
+                z-index: 2000;
+                opacity: 0;
+                visibility: hidden;
+                transition: 0.3s;
+            }
+
+            #menu-overlay.active {
+                opacity: 1;
+                visibility: visible;
+            }
+        }
+
+        /* MOBIL 9. KISIM – GLASS HEADER                          */
+
+        .glass-header {
+            display: none;
+        }
+
+        @media (max-width: 900px) {
+            .glass-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                position: fixed;
+                /* inset: 0 0 auto 0; */
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 70px;
+                padding: 0 20px;
+                background: rgba(11, 17, 22, 0.6);
+                backdrop-filter: blur(10px);
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                z-index: 2050;
+            }
+
+            .glass-logo {
+                font-family: var(--heading-font);
+                font-size: 1.5rem;
+                font-weight: bold;
+                color: white;
+                font-style: italic;
+                text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            }
+
+            .glass-logo a {
+                font-family: var(--heading-font);
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                font-style: italic;
+                display: flex;
+                align-items: center;
+                transition: 0.3s;
+                text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+                gap: 6px;
+                font-size: 1.5rem;
+            }
+
+            .glass-logo a span {
+                color: var(--blue);
+                gap: 6px;
+                font-size: 1.5rem;
+            }
+
+            .glass-logo a:hover {
+                opacity: 0.8;
+            }
+        }
+
+
+        .bg-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background:
+                linear-gradient(to bottom,
+                    rgba(11, 17, 22, 0.75),
+                    rgba(11, 17, 22, 0.90)),
+                url('./Galeri/body.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: -1;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+            height: 100vh;
+            touch-action: none;
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                width: 95%;
+                max-height: 85vh;
+                overflow-y: auto;
+            }
+
+            .modal-header {
+                height: 150px;
+                padding: 15px;
+            }
+
+            .modal-header h2 {
+                font-size: 1.6rem;
+            }
+
+            .modal-body {
+                padding: 15px;
+                font-size: 0.95rem;
+            }
+
+            .close-btn {
+                top: 10px;
+                right: 10px;
+                width: 35px;
+                height: 35px;
+                font-size: 1rem;
+            }
+
+            .modal-body ul {
+                padding-left: 5px;
+                list-style-type: none;
+                margin: 15px 0;
+            }
+
+            .modal-body li {
+                position: relative;
+                padding-left: 25px;
+                margin-bottom: 12px;
+                line-height: 1.5;
+            }
+
+            .modal-body li::before {
+                content: '✓';
+                position: absolute;
+                left: 0;
+                top: 1px;
+                color: var(--blue);
+                font-weight: bold;
+                font-size: 1.1rem;
+            }
+
+            @media (max-width: 480px) {
+                .modal-content {
+                    width: 95%;
+                    max-height: 95vh;
+                    overflow: hidden;
+                }
+
+                .modal-header {
+                    height: 100px;
+                    padding: 10px;
+                }
+
+                .modal-header h2 {
+                    font-size: 1.2rem;
+                }
+
+                .modal-body {
+                    padding: 10px;
+                    font-size: 0.8rem;
+                    line-height: 1.3;
+                }
+
+                .close-btn {
+                    top: 5px;
+                    right: 5px;
+                    width: 30px;
+                    height: 30px;
+                }
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TransportationService",
+  "name": "Erson Turizm",
+  "image": "https://ersonturizm.com/Galeri/home_3.jpg",
+  "url": "https://ersonturizm.com",
+  "telephone": "+905325104667",
+  "email": "info@ersonturizm.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "İstanbul",
+    "addressCountry": "TR"
+  },
+  "areaServed": "İstanbul",
+  "serviceType": [
+    "Personel Taşımacılığı",
+    "Okul Servisi",
+    "Gezi Taşımacılığı",
+    "Kına Organizasyonu Servisi",
+    "Nişan Organizasyonu Servisi"
+  ]
+}
+</script>
+</head>
+
+<body>
+    <div class="bg-fixed"></div>
+    <div id="menu-overlay"></div>
+    <div class="preloader">
+        <div class="loader-text" data-text="ERSON TURİZM">ERSON TURİZM</div>
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-img" src="" alt="Erson">
+    </div>
+    <div class="glass-header">
+        <div class="glass-logo">
+            <a href="#">ERSON <span style="color: #3498db;">TURİZM</span></a>
+        </div>
+    </div>
+    <button class="mobile-toggle">☰ MENÜ</button>
+
+    <aside id="sidebar">
+        <div>
+
+            <a class="brand" style="cursor: default;">ERSON<br><span>TURİZM</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Ana Sayfa</a></li>
+                    <li><a href="#services">Hizmetlerimiz</a></li>
+                    <li><a href="#about">Kurumsal</a></li>
+                    <li><a href="#fleet">Galeri</a></li>
+                    <li><a href="#contact">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="footer-separator"></div>
+            <div class="sidebar-contact-wrapper">
+
+                <div class="contact-row">
+                    <a href="tel:+905325104667" class="sidebar-link">+90 532 510 46 67</a>
+
+                    <div class="copy-btn" onclick="copyText(this, '+905325104667')" title="Numarayı Kopyala">
+                        <i class="fa-regular fa-copy"></i>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <a href="mailto:info@ersonturizm.com" class="sidebar-link">info@ersonturizm.com</a>
+
+                    <div class="copy-btn" onclick="copyText(this, 'info@ersonturizm.com')" title="Maili Kopyala">
+                        <i class="fa-regular fa-copy"></i>
+                    </div>
+                </div>
+    </aside>
+
+    <main>
+        <section id="home">
+            <div class="reveal">
+                <h1>ERSON TURİZM <br><span>YOLCULUĞUN VIP HALİ</span></h1>
+                <div class="hero-desc">
+                    İstanbul genelinde personel taşımacılığı, okul servisi ve özel günlerinizde
+                    Erson Turizm; güvenli, konforlu ve zamanında hizmet sunar.
+                </div>
+                <a href="#contact" class="btn-hemenTeklifAl">Hemen Teklif Al</a>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="reveal">
+                <h2 class="section-title">HİZMETLERİMİZ</h2>
+                <div class="grid-container">
+
+                    <div class="service-box" onclick="openModal('modal-personel')">
+                        <div class="service-number">01</div>
+                        <h3>Personel Servisi</h3>
+                        <p class="service-desc">İş hayatında zaman en değerli kaynaktır. Deneyimli sürücülerimiz ve
+                            optimize edilmiş rotalarımızla
+                            ekibinizi tam vaktinde ve güvenle işe ulaştırıyoruz.</p>
+                        <p class="service-link">Detaylar için tıklayın ➜</p>
+                    </div>
+
+                    <div class="service-box" onclick="openModal('modal-okul')">
+                        <div class="service-number">02</div>
+                        <h3>Okul Taşımacılığı</h3>
+                        <p class="service-desc">En değerli varlıklarınız bize emanet. Tam donanımlı araçlarımız ve
+                            rehber
+                            personelimizle,
+                            öğrencilerimiz için evden okula güvenli bir yolculuk.</p>
+                        <p class="service-link">Detaylar için tıklayın ➜</p>
+                    </div>
+
+                    <div class="service-box" onclick="openModal('modal-organizasyon')">
+                        <div class="service-number">03</div>
+                        <h3>Organizasyon</h3>
+                        <p class="service-desc">Düğün, gezi ve tüm özel davetlerinizde ulaşım derdini
+                            bize bırakın. Siz anın tadını çıkarın, biz yolu planlayalım.
+                        </p>
+                        <p class="service-link">Detaylar için tıklayın ➜</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="process">
+                <div class="reveal">
+                    <h2 class="section-title">SÜREÇ NASIL İŞLİYOR?</h2>
+
+                    <div class="process-container">
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-file-signature"></i>
+                                <span class="step-number">01</span>
+                            </div>
+                            <h3>Planlama</h3>
+                            <p>Siz talebinizi iletin, biz en verimli rotayı planlayalım.
+                                İhtiyacınıza en uygun araç tipi ve güzergahı belirleyip size sunalım.</p>
+                        </div>
+
+                        <!-- <div class="step-arrow">➜</div> -->
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-file-contract"></i>
+                                <span class="step-number">02</span>
+                            </div>
+                            <h3>Hazırlık</h3>
+                            <p>Detaylarda anlaştıktan sonra süreci resmiyete döküyoruz.
+                                Tüm yasal prosedürleri ve sigorta işlemlerini sizin adınıza biz hallediyoruz.</p>
+                        </div>
+
+                        <!-- <div class="step-arrow">➜</div> -->
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                <i class="fas fa-tasks"></i>
+                                <span class="step-number">03</span>
+                            </div>
+                            <h3>Yolculuk</h3>
+                            <p>Yolculuk başlasın! Araç ve sürücü bilgilerini size iletiyor,
+                                tüm operasyonu 7/24 canlı takip sistemiyle denetim altında tutuyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- KURUMSAL 1 -->
+        <section id="about">
+            <div class="reveal about-container">
+
+                <div class="about-text-content">
+                    <h2 class="section-title">NEDEN ERSON?</h2>
+                    <p>
+                        1998’den bu yana edindiğimiz sektör tecrübemizle, yolculuğu yalnızca bir ulaşım değil;
+                        güvenli, konforlu ve planlı bir hizmet olarak ele alıyoruz.
+                        Tüm araçlarımız D2 belgeli olup,
+                        sürücülerimiz güvenli sürüş ve psikoteknik eğitimlerden geçmiştir.
+                    </p>
+
+                    <ul class="about-list">
+                        <li> <span>➜</span> 7/24 Operasyon Desteği </li>
+                        <li> <span>➜</span> Tamamı Kasko Sigortalı Araçlar </li>
+                        <li> <span>➜</span> Dakiklik Garantisi </li>
+                    </ul>
+                </div>
+                <div class="about-image-wrapper">
+                    <div class="image-border-decor"></div>
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070"
+                        alt="Erson Turizm">
+                </div>
+            </div>
+            <!-- KURUMSAL 2 -->
+            <div class="stats-wrapper reveal">
+                <div class="stat-item">
+                    <div class="stat-number" id="count-arac">0</div>
+                    <div class="stat-label">ARAÇ FİLOSU</div>
+                </div>
+
+                <div class="stat-divider"></div>
+
+                <div class="stat-item">
+                    <div class="stat-number" id="count-yolcu">0</div>
+                    <div class="stat-label">YILLIK YOLCU</div>
+                </div>
+
+                <div class="stat-divider"></div>
+
+                <div class="stat-item special-card">
+                    <div class="corner-ribbon">1998'den beri</div>
+                    <div class="stat-number" id="count-tecrube">0</div>
+                    <div class="stat-label">YILLIK TECRÜBE</div>
+                </div>
+            </div>
+
+        </section>
+        <!-- KURUMSAL 1-2 SONU -->
+
+        <!-- FILO -->
+        <section id="fleet">
+            <div class="reveal">
+                <h2 class="section-title">FİLOMUZDAN KARELER</h2>
+                <div class="fleet-gallery">
+                    <div class="fleet-item" onclick="openLightbox(this)"
+                        style="background-image: url('./Galeri/modal_2.jpg');" data-src="Galeri/modal_2.jpg">
+                        <div class="fleet-overlay">
+                            <div class="fleet-name">Öğrenci Servisi</div>
+                            <small></small>
+                        </div>
+                    </div>
+                    <div class="fleet-item" onclick="openLightbox(this)"
+                        style="background-image: url('./Galeri/ducato_1.jpg');" data-src="Galeri/Ducato_1.jpg">
+                        <div class="fleet-overlay">
+                            <div class="fleet-name">16 Kişilik Standart</div>
+                            <small>Personel Aracı</small>
+                        </div>
+                    </div>
+                    <div class="fleet-item" onclick="openLightbox(this)"
+                        style="background-image: url('./Galeri/modal_.jpeg');" data-src="Galeri/modal_.jpeg">
+                        <div class="fleet-overlay">
+                            <div class="fleet-name">Personel Servisi</div>
+                            <small></small>
+                        </div>
+                    </div>
+                    <div class="fleet-item" onclick="openLightbox(this)"
+                        style="background-image: url('./Galeri/home_4.jpeg');" data-src="Galeri/home_4.jpeg">
+                        <div class="fleet-overlay">
+                            <div class="fleet-name">19 Kişilik</div>
+                            <small>Okul Paket</small>
+                        </div>
+                    </div>
+                    <div class="fleet-item" onclick="openLightbox(this)"
+                        style="background-image: url('./Galeri/ducato_2.jpg');" data-src="Galeri/Ducato_2.jpg">
+                        <div class="fleet-overlay">
+                            <div class="fleet-name">Erson Turizm</div>
+                            <small></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FILO SONU -->
+
+        <!-- ILETISIM -->
+        <section id="contact">
+            <div class="reveal contact-container">
+                <div class="contact-info-box">
+                    <h2 class="contact-title">BİZE ULAŞIN</h2>
+                    <p class="contact-subtitle">Hayalinizdeki yolculuk bir telefon uzağınızda.</p>
+
+                    <p>📍
+                        <span class="allow-select">Kartaltepe, Terakki Çk. Ekici Apartman No.3, 34145
+                            Bakırköy/İstanbul</span>
+                    </p>
+
+                    <p>📞
+                        <span class="allow-select">0532 510 46 67</span>
+                    </p>
+
+                    <p>✉️
+                        <span class="allow-select">info@ersonturizm.com</span>
+                    </p>
+                </div>
+                <div class="contact-form-box">
+                    <form onsubmit="event.preventDefault(); sendForm();" class="contact-form">
+
+                        <input type="text" name="name" placeholder="Adınız Soyadınız" required class="form-input">
+
+                        <input type="tel" name="phone" placeholder="Telefon Numaranız" required class="form-input">
+
+                        <textarea name="message" rows="4" placeholder="Mesajınız / Talep Detayı" required
+                            class="form-input"></textarea>
+
+                        <button class="btn-main contact-submit-btn">GÖNDER</button>
+                    </form>
+                </div>
+            </div>
+            <div id="notification" class="notification">✅ Mesajınız Başarıyla İletildi!</div>
+        </section>
+        <!-- ILETISIM SONU -->
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-logo allow-select">ERSON<span>TURİZM</span></div>
+                <p class="footer-slogan">Yolculuğun güvenli ve konforlu hali.</p>
+
+                <!-- <div class="footer-socials">
+                    <a href="#" class="social-circle">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://wa.me/905550000000" class="social-circle" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#" class="social-circle">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" class="social-circle">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div> -->
+
+                <div class="footer-copyright allow-select">
+                    &copy; 2026 Erson Turizm. Tüm hakları saklıdır. <br>
+                </div>
+            </div>
+            <!-- yasal yükümlülük bilgilendirme -->
+            <div class="footer-links">
+                <a href="javascript:void(0)" onclick="openModal('modal-kvkk')">
+                    KVKK Aydınlatma Metni
+                </a>
+                <span>|</span>
+                <a href="javascript:void(0)" onclick="openModal('modal-gizlilik')">
+                    Gizlilik & Çerez Politikası
+                </a>
+                <span>|</span>
+                <a href="javascript:void(0)" onclick="openModal('modal-hizmet')">
+                    Hizmet Standartları
+                </a>
+            </div>
+            <!-- footer sonu -->
+        </footer>
+
+    </main>
+
+    <!-- Modals -->
+
+    <div id="modal-okul" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-okul')">✕</button>
+
+            <div class="modal-header" style="background-image: url('./Galeri/modal_2.jpg');">
+                <h2>Okul Taşımacılığı</h2>
+            </div>
+
+            <div class="modal-body">
+                <h3>En Değerlileriniz Bize Emanet</h3>
+                <p>Çocuklarımızın evden okula, okuldan eve yolculuğu
+                    bizim en büyük sorumluluğumuzdur. "Okul Servis Araçları
+                    Yönetmeliği"ne %100 uygun araçlarımızla, güvenlikten asla taviz vermiyoruz.</p>
+                <ul>
+                    <li>👩‍💼 <strong>Rehber Personel:</strong> Öğrencileri kapıdan alıp kapıya teslim eden deneyimli
+                        hostesler.</li>
+                    <li>🛡️ <strong>3 Noktalı Emniyet Kemeri:</strong> Her koltukta 3 noktalı sensörlü emniyet kemeri,
+                        otomatik kapı sensörleri ve dur levhası.</li>
+
+                </ul>
+                <p style="margin-bottom: 5px;">Çocuğunuzun güvenliği için hiçbir detay şansa bırakılmaz.</p>
+                <button class="btn-main" onclick="closeModal('modal-okul'); window.location.href='#contact'">Bize
+                    Ulaşın</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-organizasyon" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-organizasyon')">✕</button>
+
+            <div class="modal-header" style="background-image: url('./Galeri/modal_1.jpeg');">
+                <h2>Organizasyon & Gezi</h2>
+            </div>
+
+            <div class="modal-body">
+                <h3>Özel Günlerinizde Yanınızdayız</h3>
+                <p>İster keyifli bir kültür turu, ister kalabalık bir düğün organizasyonu...
+                    Kişi sayısı ve rota ne olursa olsun, Türkiye'mizin her bir köşesine. Erson Turizm geniş araç
+                    filosuyla yanınızda.</p>
+                <ul>
+                    <li>💍 <strong>Düğün & Nişan:</strong> Düğün, nişan ve özel davetlerinizde misafirlerinizin tören
+                        alanına prestijli ve konforlu transferi.</li>
+                    <li>🗺️ <strong>Turistik Geziler:</strong> Şehir içi veya şehirlerarası kültür turları için D2
+                        belgeli
+                        otobüsler.</li>
+                </ul>
+                <p style="margin-bottom: 5px;">16 kişiden 55 kişiye kadar geniş araç seçenekleri.</p>
+                <button class="btn-main"
+                    onclick="closeModal('modal-organizasyon'); window.location.href='#contact'">Bize
+                    Ulaşın</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-personel" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-personel')">✕</button>
+
+            <div class="modal-header" style="background-image: url('./Galeri/modal_.jpeg');">
+                <h2>Personel Taşımacılığı</h2>
+            </div>
+
+            <div class="modal-body">
+                <h3>İş Gücü Kaybını Sıfıra İndiriyoruz</h3>
+                <p>Sabah mesai başlangıcında personelin huzurlu ve zamanında iş yerinde olması, o günkü verimi doğrudan
+                    etkiler. Erson Turizm olarak;</p>
+                <ul>
+                    <li>⏱️ <strong>Dakik ve Planlı Servis:</strong> Personelinizin tam mesai saatinde kart basmasını
+                        garanti eden,
+                        trafiğe ve vardiya düzenine göre optimize edilmiş rota planlaması.</li>
+                    <li>📉 <strong>Maliyet Optimizasyonu:</strong> Gereksiz kilometreleri ve boş koltuk maliyetini
+                        ortadan kaldıran,
+                        firmanıza en uygun araç kapasitesi ve güzergah analizi.</li>
+                    <li>📱 <strong>Bilgilendirme Odaklı Servis Yönetimi:</strong> Servis süreçleri boyunca düzenli
+                        bilgilendirme sağlanır.</li>
+                </ul>
+                <p style="margin-bottom: 5px;">Talep edilmesi halinde referans bilgileri paylaşılabilir.</p>
+                <button class="btn-main" onclick="closeModal('modal-personel'); window.location.href='#contact'">Bize
+                    Ulaşın</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-kvkk" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-kvkk')">✕</button>
+
+            <div class="modal-header" style="height:120px; background:none;">
+                <h2>KVKK Aydınlatma Metni</h2>
+            </div>
+
+            <div class="modal-body">
+                <p>
+                    6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) kapsamında,
+                    Erson Turizm olarak kişisel verilerinizin güvenliğini önemsiyoruz.
+                </p>
+
+                <p>
+                    Kişisel verileriniz; hizmet süreçlerinin yürütülmesi, iletişim faaliyetlerinin
+                    sağlanması ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenmektedir.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-gizlilik" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-gizlilik')">✕</button>
+
+            <div class="modal-header" style="height:120px; background:none;">
+                <h2>Gizlilik & Çerez Politikası</h2>
+            </div>
+
+            <div class="modal-body">
+                <p>
+                    Web sitemizde kullanıcı deneyimini geliştirmek ve hizmet kalitesini artırmak
+                    amacıyla çerezler kullanılmaktadır.
+                </p>
+
+                <p>
+                    Çerezler tarayıcı ayarlarınız üzerinden dilediğiniz zaman kontrol edilebilir
+                    veya devre dışı bırakılabilir.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-hizmet" class="service-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-hizmet')">✕</button>
+
+            <div class="modal-header" style="height:120px; background:none;">
+                <h2>Hizmet Standartlarımız</h2>
+            </div>
+
+            <div class="modal-body">
+                <ul>
+                    <li>✔ Periyodik araç bakımları</li>
+                    <li>✔ Belgeli ve deneyimli sürücüler</li>
+                    <li>✔ Yasal mevzuata %100 uyum</li>
+                    <li>✔ Güvenli ve zamanında ulaşım</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- Modals sonu -->
+    <!-- wp svg cizimi -->
+    <a href="https://wa.me/905325104667" class="whatsapp-float" target="_blank">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="white">
+            <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+        </svg>
+    </a>
+    <a href="#" class="back-to-top" id="backToTop" onclick="scrollToTop(); return false;">
+        ▲
+    </a>
+    <!-- JS -->
+    <script>
+        //PRELOADER 
+        document.addEventListener('DOMContentLoaded', () => {
+            const preloader = document.querySelector('.preloader');
+
+
+            let sureDoldu = false;
+            let sayfaYuklendi = false;
+
+            function kapiyiAc() {
+                if (sureDoldu === true && sayfaYuklendi === true) {
+
+                    preloader.style.opacity = '0';
+
+                    setTimeout(() => {
+                        preloader.style.display = 'none';
+                        document.body.style.overflowY = 'auto';
+                    }, 500);
+                }
+            }
+
+            setTimeout(() => {
+                sureDoldu = true;
+                kapiyiAc();
+            }, 2000);
+
+            window.addEventListener('load', () => {
+                sayfaYuklendi = true;
+                kapiyiAc();
+            });
+        });
+
+
+
+        //MOBİL MENÜ
+        const sidebar = document.getElementById('sidebar');
+        function toggleMenu() {
+            sidebar.classList.toggle('active');
+        }
+
+        //SCROLL REVEAL
+        window.addEventListener('scroll', reveal);
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+        reveal();
+
+        //MENU ACTIVE STATE
+        const sections = document.querySelectorAll('section, #home');
+        const navLi = document.querySelectorAll('#sidebar nav ul li a');
+
+        function updateActiveMenu() {
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+
+
+                if (window.scrollY >= (sectionTop - sectionHeight / 3)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            if (window.scrollY < 100) {
+                current = 'home';
+            }
+
+            navLi.forEach(a => {
+                a.classList.remove('active');
+                if (current && a.getAttribute('href') === '#' + current) {
+                    a.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', updateActiveMenu);
+        window.addEventListener('load', updateActiveMenu);
+
+        //     const heroImages = [
+        //         'Galeri/home_3.jpg',
+        //         'Galeri/home_1.jpg',
+        //         'Galeri/home_2.jpg',
+        //         'Galeri/home_4.jpg',
+        //         'Galeri/galeri_2.jpeg',
+        //         'Galeri/neden_erson.jpg'
+        //     ];
+
+        //     let current = 0;
+        //     let showingBefore = true;
+
+        //     const home = document.getElementById('home');
+        //     const before = home;
+        //     const after = home;
+
+        //     function setBackground(layer, image) {
+        //         layer.style.setProperty(
+        //             'background-image',
+        //             `linear-gradient(to right,
+        //     rgba(11,17,22,1) 0%,
+        //     rgba(11,17,22,0.7) 60%,
+        //     rgba(11,17,22,0.4) 100%),
+        //    url('${image}')`
+        //         );
+        //     }
+        
+        //     setBackground(home, heroImages[0]);
+
+        // setInterval(() => {
+        //     current = (current + 1) % heroImages.length;
+        //     setBackground(home, heroImages[current]);
+        // }, 7000);
+
+        //Modal Açma
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.style.display = 'flex';
+            setTimeout(() => {
+                modal.classList.add('active');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        //Modal Kapatma Fonksiyonu
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('active');
+            setTimeout(() => {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+        window.onclick = function (event) {
+            if (event.target.classList.contains('service-modal')) {
+                event.target.classList.remove('active');
+                setTimeout(() => {
+                    event.target.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }, 300);
+            }
+        }
+
+        //LIGHTBOX
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+
+        function openLightbox(element) {
+            const imgSrc = element.getAttribute('data-src');
+            lightboxImg.src = imgSrc;
+            lightbox.style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            lightbox.style.display = 'none';
+        }
+        // Sayaç
+        let counterStarted = false;
+
+        window.addEventListener('scroll', () => {
+            const statsSection = document.querySelector('.stats-wrapper');
+            const windowHeight = window.innerHeight;
+
+            if (statsSection) {
+                const elementTop = statsSection.getBoundingClientRect().top;
+
+                if (elementTop < windowHeight - 50 && !counterStarted) {
+
+                    animateCounter("count-arac", 0, 30, 2000);
+                    animateCounter("count-yolcu", 0, 120, 2000);
+                    animateCounter("count-tecrube", 0, 25, 2000);
+
+                    counterStarted = true;
+                }
+            }
+        });
+
+        function animateCounter(id, start, end, duration) {
+            let obj = document.getElementById(id);
+            let range = end - start;
+            let minTimer = 50;
+            let stepTime = Math.abs(Math.floor(duration / range));
+            stepTime = Math.max(stepTime, minTimer);
+
+            let startTime = new Date().getTime();
+            let endTime = startTime + duration;
+            let timer;
+
+            function run() {
+                let now = new Date().getTime();
+                let remaining = Math.max((endTime - now) / duration, 0);
+                let value = Math.round(end - (remaining * range));
+
+                obj.innerHTML = value + (id === 'count-yolcu' ? 'K+' : '+');
+
+                if (value == end) {
+                    clearInterval(timer);
+                }
+            }
+
+            timer = setInterval(run, stepTime);
+            run();
+        }
+
+        //FORM
+        function sendForm() {
+            event.preventDefault();
+
+            const form = event.target;
+            const formData = new FormData(form);
+            const notif = document.getElementById('notification');
+            const submitBtn = form.querySelector('.contact-submit-btn');
+
+            submitBtn.innerText = "Gönderiliyor...";
+            submitBtn.disabled = true;
+
+            fetch("https://formsubmit.co/ajax/opengl6661@hotmail.com", {
+                method: "POST",
+                body: formData
+            })
+                .then(response => response.json())
+                .then(data => {
+                    notif.style.display = 'block';
+                    form.reset();
+                    submitBtn.innerText = "GÖNDER";
+                    submitBtn.disabled = false;
+
+                    setTimeout(() => {
+                        notif.style.display = 'none';
+                    }, 3000);
+                })
+                .catch(error => {
+                    alert("Bir hata oluştu, lütfen daha sonra tekrar deneyin.");
+                    submitBtn.innerText = "GÖNDER";
+                    submitBtn.disabled = false;
+                    console.error('Hata:', error);
+                });
+        }
+
+        window.addEventListener('scroll', function () {
+            var btn = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                btn.classList.add('show');
+            } else {
+                btn.classList.remove('show');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /*FOCUS KILLER*/
+        window.addEventListener('scroll', function () {
+            const activeEl = document.activeElement;
+
+            if (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA') {
+
+                const contactSection = document.getElementById('contact');
+                const rect = contactSection.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+
+                if (rect.bottom < 100 || rect.top > windowHeight - 100) {
+                    activeEl.blur();
+                }
+            }
+        });
+
+        document.addEventListener('mousedown', function (event) {
+
+            if (event.target.tagName !== 'INPUT' && event.target.tagName !== 'TEXTAREA') {
+
+                if (document.activeElement && (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA')) {
+                    document.activeElement.blur();
+                }
+                if (window.getSelection) {
+                    window.getSelection().removeAllRanges();
+                }
+            }
+        });
+
+        /*KOPYALAMA*/
+        function copyText(element, textToCopy) {
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const icon = element.querySelector('i');
+
+
+                if (element.dataset.timer) {
+                    clearTimeout(element.dataset.timer);
+                    element.classList.remove('copied');
+                    void element.offsetWidth;
+                }
+
+                element.classList.add('copied');
+
+                icon.classList.remove('fa-copy', 'fa-regular');
+                icon.classList.add('fa-check', 'fa-solid');
+                icon.style.color = '#25d366';
+
+                setTimeout(() => {
+                    icon.classList.remove('fa-check', 'fa-solid');
+                    icon.classList.add('fa-copy', 'fa-regular');
+                    element.classList.remove('copied');
+                    icon.style.color = '';
+                }, 2000);
+
+            }).catch(err => {
+                console.error('Kopyalama hatası:', err);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            const btn = document.querySelector('.mobile-toggle');
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('menu-overlay');
+            const menuLinks = document.querySelectorAll('#sidebar nav ul li a');
+
+
+            btn.addEventListener('click', function (e) {
+                e.stopPropagation();
+
+                if (sidebar.classList.contains('active')) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            });
+
+
+            overlay.addEventListener('click', function () {
+                closeMenu();
+            });
+
+
+            menuLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+
+            function openMenu() {
+                sidebar.classList.add('active');
+                overlay.classList.add('active');
+                document.body.classList.add('menu-open');
+                btn.innerHTML = '✕ KAPAT';
+                btn.style.background = '#e74c3c';
+            }
+
+            function closeMenu() {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.classList.remove('menu-open');
+                btn.innerHTML = '☰ MENÜ';
+                btn.style.background = '#3498db';
+            }
+        });
+
+    </script>
+</body>
+
+</html>
