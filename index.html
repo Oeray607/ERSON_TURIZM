@@ -2044,9 +2044,9 @@
                     </p>
                 </div>
                 <div class="contact-form-box">
-                    <form action="https://formsubmit.co/opengl6661@hotmail.com" method="POST" class="contact-form">
-
+                    <form onsubmit="sendForm(event)" class="contact-form">
                         <input type="hidden" name="_captcha" value="false">
+
                         <input type="text" name="name" placeholder="Adınız Soyadınız" required class="form-input">
 
                         <input type="tel" name="phone" placeholder="Telefon Numaranız" required class="form-input">
@@ -2058,7 +2058,7 @@
                     </form>
                 </div>
             </div>
-            <!-- <div id="notification" class="notification">✅ Mesajınız Başarıyla İletildi!</div> -->
+            <div id="notification" class="notification">✅ Mesajınız Başarıyla İletildi!</div>
         </section>
         <!-- ILETISIM SONU -->
 
@@ -2381,7 +2381,7 @@
         //    url('${image}')`
         //         );
         //     }
-
+        
         //     setBackground(home, heroImages[0]);
 
         // setInterval(() => {
@@ -2480,7 +2480,7 @@
         }
 
         //FORM
-        function sendForm() {
+        function sendForm(event) {
             event.preventDefault();
 
             const form = event.target;
