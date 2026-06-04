@@ -1,1 +1,1 @@
-[www](https://ersonturizm.com/)
+https://ersonturizm.com/
